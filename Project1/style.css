@@ -1,0 +1,67 @@
+/* General style  */
+body{
+    font-family: Arial,sans-serif;
+    margin: 0;
+    padding: 0;
+    color: rgb(191, 245, 187);
+}
+header{
+    background-color: #207516;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+h1{
+    font-size: 36px;
+    margin: 0;
+}
+/* Content style */
+.content {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+/* Biography style */
+.biography{
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+.biography h2{
+    font-size: 25px;
+    margin-bottom: 10px;
+
+}
+/* Achivement section  */
+.achivements{
+    background-color: rgb(5, 4, 4);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.achivements h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+
+}
+.achivements ul {
+    list-style-type: disc;
+    padding-left: 20px;
+
+}
+.achivements li {
+    margin-bottom: 10px;
+}
+/* Footer satyle */
+footer {
+    text-align: center;
+    padding: 10px;
+    /* margin-bottom: 2px; */
+    background-color: #434e42;
+    color: #000000;
+    position:fixed;
+    bottom: 0;
+    width: 100%;
+}
